@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manoj054.github.io/website-/sitemap.xml
+Sitemap: https://smrkbookkeeping.com/sitemap.xml
